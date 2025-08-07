@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marta - Frontend Developer</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-row">
+                <a href="./index.html" class="logo" aria-label="Переход на главную страницу">
+                    <strong>Marta</strong> Frontend
+                </a>
+                <button class="dark-mode-btn">
+                    <img class="dark-mode-btn__icon" src="./img/icons/sun.svg" alt="Light mode">
+                    <img class="dark-mode-btn__icon" src="./img/icons/moon.svg" alt="Dark mode">
+                </button>
+                <ul class="nav-list">
+                    <li class="nav-list__item"><a class="nav-list__link nav-list__link--active"
+                            href="./index.html">Главная</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link" href="./projects.html">Проекты</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link" href="./skills.html">Навыки</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link" href="./contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="header">
+        <div class="header__wrapper">
+            <h1 class="header__title">
+                <strong>Привет, я <em>Марта</em></strong><br>
+                Фронтенд-разработчик
+            </h1>
+            <div class="header__text">
+                <p>Создаю адаптивные и интерактивные веб-интерфейсы</p>
+            </div>
+            <a class="btn" href="./contacts.html" aria-label="Связаться со мной">Обсудить проект</a>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1 class="title-1">Обо мне</h1>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h2 class="title-2">Мои навыки</h2>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check"></i> Адаптивная и кросс-браузерная верстка (Pixel Perfect)</li>
+                        <li><i class="fas fa-check"></i> Чистый и поддерживаемый код (БЭМ, SCSS, CSS-анимации)</li>
+                        <li><i class="fas fa-check"></i> JavaScript (базовый уровень, работа с DOM)</li>
+                        <li><i class="fas fa-check"></i> Оптимизация под мобильные устройства</li>
+                    </ul>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h2 class="title-2">Что я делаю</h2>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check"></i> Верстка из Figma с точностью до пикселя</li>
+                        <li><i class="fas fa-check"></i> Анимации и микро-взаимодействия для улучшения UX</li>
+                        <li><i class="fas fa-check"></i> Оптимизация скорости загрузки страниц</li>
+                        <li><i class="fas fa-check"></i> Создание интерактивных элементов</li>
+                    </ul>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h2 class="title-2">Что пока не предлагаю</h2>
+                    <ul class="about-list">
+                        <li><i class="fas fa-hourglass-half"></i> Сложные SPA на React/Vue (активно изучаю)</li>
+                        <li><i class="fas fa-hourglass-half"></i> Сложную backend-разработку</li>
+                    </ul>
+                    <div class="about-note">
+                        <i class="fas fa-bolt"></i> Скоро добавлю новые технологии в свои услуги!
+                    </div>
+                </div>
+            </div>
+            <div class="cta-section">
+                <h2 class="title-2">Готова обсудить ваш проект!</h2>
+                <p class="cta-text">Давайте создадим что-то особенное вместе</p>
+                <div class="cta-buttons">
+                    <a class="btn" href="./contacts.html">Связаться со мной</a>
+                    <a class="btn-outline" href="./projects.html">Посмотреть работы</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <!-- Контакты в один блок -->
+                <div class="footer__contacts">
+                    <a href="mailto:martacrystal9@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i> martacrystal9@gmail.com
+                    </a>
+                    <a href="tel:+375297160566" class="contact-link">
+                        <i class="fas fa-phone-alt"></i> +375 (29) 716-05-66
+                    </a>
+                </div>
+
+                <!-- Соцсети -->
+                <div class="footer__social">
+                    <a href="https://github.com/ваш-ник" target="_blank" class="github-link" aria-label="GitHub">
+                        <img src="./img/icons/gitHub.svg" alt="GitHub" width="30" class="github-icon">
+                    </a>
+                </div>
+
+                <!-- Копирайт -->
+                <div class="copyright">
+                    <p>© 2025 Marta. Frontend Developer</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

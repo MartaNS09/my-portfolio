@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelancer portfolio - Skills</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-row">
+                <a href="./index.html" class="logo" aria-label="Переход на главную страницу">
+                    <strong>Marta</strong> Frontend
+                </a>
+                <button class="dark-mode-btn">
+                    <img class="dark-mode-btn__icon" src="./img/icons/sun.svg" alt="Light mode">
+                    <img class="dark-mode-btn__icon" src="./img/icons/moon.svg" alt="Dark mode">
+                </button>
+                <ul class="nav-list">
+                    <li class="nav-list__item"><a class="nav-list__link " href="./index.html">Главная</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link" href="./projects.html">Проекты</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link nav-list__link--active"
+                            href="./skills.html">Навыки</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link" href="./contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="section">
+        <div class="container">
+            <h1 class="title-1">My Skills</h1>
+
+            <div class="skills-grid">
+                <!-- Frontend Skills -->
+                <div class="skills-category">
+                    <h2 class="skills-category__title">
+                        <i class="fas fa-code"></i> Frontend Development
+                    </h2>
+                    <div class="skills-category__items">
+                        <!-- HTML/CSS -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-html5"></i>
+                                    <i class="fab fa-css3-alt"></i>
+                                </div>
+                                <h3 class="skill-name">HTML5/CSS3</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="95">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">95%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- JavaScript -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-js"></i>
+                                </div>
+                                <h3 class="skill-name">JavaScript</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="70">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">70%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TypeScript -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h3 class="skill-name">TypeScript</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="40">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">40%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- React -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-react"></i>
+                                </div>
+                                <h3 class="skill-name">React</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="30">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">30%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Design Skills -->
+                <div class="skills-category">
+                    <h2 class="skills-category__title">
+                        <i class="fas fa-paint-brush"></i> Design & UX
+                    </h2>
+                    <div class="skills-category__items">
+                        <!-- UI/UX -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <h3 class="skill-name">Responsive Design</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="90">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">90%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Animations -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fas fa-spinner"></i>
+                                </div>
+                                <h3 class="skill-name">UI Animations</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="85">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">85%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Figma -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-figma"></i>
+                                </div>
+                                <h3 class="skill-name">Figma</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="80">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">80%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend Skills -->
+                <div class="skills-category">
+                    <h2 class="skills-category__title">
+                        <i class="fas fa-server"></i> Backend & Tools
+                    </h2>
+                    <div class="skills-category__items">
+                        <!-- Node.js -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-node-js"></i>
+                                </div>
+                                <h3 class="skill-name">Node.js</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="40">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">40%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Git -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fab fa-git-alt"></i>
+                                </div>
+                                <h3 class="skill-name">Git</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="80">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">80%</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Webpack -->
+                        <div class="skill-card">
+                            <div class="skill-card__header">
+                                <div class="skill-icon">
+                                    <i class="fas fa-cube"></i>
+                                </div>
+                                <h3 class="skill-name">Webpack</h3>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="circular-progress" data-value="30">
+                                    <svg class="progress-ring" width="100" height="100">
+                                        <circle class="progress-ring__circle-bg" stroke-width="8" fill="transparent"
+                                            r="40" cx="50" cy="50" />
+                                        <circle class="progress-ring__circle" stroke-width="8" fill="transparent" r="40"
+                                            cx="50" cy="50" />
+                                    </svg>
+                                    <div class="progress-value">30%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <!-- Контакты в один блок -->
+                <div class="footer__contacts">
+                    <a href="mailto:martacrystal9@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i> martacrystal9@gmail.com
+                    </a>
+                    <a href="tel:+375297160566" class="contact-link">
+                        <i class="fas fa-phone-alt"></i> +375 (29) 716-05-66
+                    </a>
+                </div>
+
+                <!-- Соцсети -->
+                <div class="footer__social">
+                    <a href="https://github.com/ваш-ник" target="_blank" class="github-link" aria-label="GitHub">
+                        <img src="./img/icons/gitHub.svg" alt="GitHub" width="30" class="github-icon">
+                    </a>
+                </div>
+
+                <!-- Копирайт -->
+                <div class="copyright">
+                    <p>© 2025 Marta. Frontend Developer</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
+    <script>
+        // Анимация круговых прогресс-баров
+        document.addEventListener('DOMContentLoaded', function () {
+            const circularProgresses = document.querySelectorAll('.circular-progress');
+
+            circularProgresses.forEach(progress => {
+                const value = progress.getAttribute('data-value');
+                const circle = progress.querySelector('.progress-ring__circle');
+                const radius = circle.r.baseVal.value;
+                const circumference = 2 * Math.PI * radius;
+                const offset = circumference - (value / 100) * circumference;
+
+                circle.style.strokeDasharray = `${circumference} ${circumference}`;
+                circle.style.strokeDashoffset = circumference;
+
+                // Анимация
+                setTimeout(() => {
+                    circle.style.transition = 'stroke-dashoffset 1.5s ease-in-out';
+                    circle.style.strokeDashoffset = offset;
+                }, 300);
+            });
+        });
+    </script>
+</body>
+</html>
