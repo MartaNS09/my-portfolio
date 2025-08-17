@@ -1,45 +1,51 @@
-// Модальные окна для проектов
-document.addEventListener("DOMContentLoaded", function () {
-  const projects = document.querySelectorAll(".project__clickable");
+function initProjectModals() {
+  const projects = document.querySelectorAll(".project");
 
   projects.forEach((project) => {
-    project.addEventListener("click", function () {
-      const img = this.querySelector("img");
-      const title = this.querySelector(".project__title").textContent;
+    project.style.cursor = "pointer";
+    project.addEventListener("click", function (e) {
+      if (e.target.tagName === "A" || e.target.tagName === "IMG") {
+        e.preventDefault();
 
-      // Создаем модальное окно
-      const modal = document.createElement("div");
-      modal.className = "modal active";
-      modal.innerHTML = `
-                        <div class="modal__content">
-                            <button class="modal__close">&times;</button>
-                            <img src="${img.src}" alt="${title}" class="modal__image">
-                            <h3 class="modal__title">${title}</h3>
-                        </div>
-                    `;
+        const imgSrc =
+          project.querySelector("img").currentSrc ||
+          project.querySelector("img").src;
+        const title = project.querySelector(".project__title").textContent;
 
-      document.body.appendChild(modal);
-      document.body.style.overflow = "hidden";
+        const modal = document.createElement("div");
+        modal.className = "modal";
+        modal.innerHTML = `
+                    <div class="modal__content">
+                        <button class="modal__close">&times;</button>
+                        <img src="${imgSrc}" alt="${title}" class="modal__image">
+                        <h3 class="modal__title">${title}</h3>
+                    </div>
+                `;
 
-      // Закрытие модального окна
-      const closeModal = () => {
-        modal.classList.remove("active");
-        setTimeout(() => {
+        document.body.appendChild(modal);
+        document.body.style.overflow = "hidden";
+
+        const closeModal = () => {
           document.body.removeChild(modal);
           document.body.style.overflow = "";
-        }, 300);
-      };
+        };
 
-      modal
-        .querySelector(".modal__close")
-        .addEventListener("click", closeModal);
-      modal.addEventListener("click", function (e) {
-        if (e.target === modal) closeModal();
-      });
+        modal
+          .querySelector(".modal__close")
+          .addEventListener("click", closeModal);
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) closeModal();
+        });
 
-      document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape") closeModal();
-      });
+        document.addEventListener("keydown", function escClose(e) {
+          if (e.key === "Escape") {
+            closeModal();
+            document.removeEventListener("keydown", escClose);
+          }
+        });
+      }
     });
   });
-});
+}
+
+document.addEventListener("DOMContentLoaded", initProjectModals);

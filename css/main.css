@@ -894,61 +894,67 @@ body {
 .copyright {
   animation-delay: 0.5s;
 }
-        /* Стили для модального окна */
-        .modal {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.8);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            z-index: 1000;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-        }
 
-        .modal.active {
-            opacity: 1;
-            visibility: visible;
-        }
+/* Модальное окно */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  opacity: 0;
+  animation: fadeIn 0.3s forwards;
+}
 
-        .modal__content {
-            background-color: #fff;
-            padding: 20px;
-            border-radius: 10px;
-            max-width: 80%;
-            max-height: 80vh;
-            overflow-y: auto;
-            position: relative;
-        }
+.modal__content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  padding: 20px;
+  background: var(--project-card-bg);
+  border-radius: 10px;
+}
 
-        .modal__close {
-            position: absolute;
-            top: 10px;
-            right: 10px;
-            font-size: 24px;
-            background: none;
-            border: none;
-            cursor: pointer;
-        }
+.modal__image {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
 
-        .modal__image {
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin: 0 auto 15px;
-        }
+.modal__title {
+  color: var(--text-color);
+  text-align: center;
+  margin-top: 20px;
+  font-size: 1.5rem;
+}
 
-        .modal__title {
-            text-align: center;
-            color: #333;
-            margin-top: 0;
-        }
+.modal__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: var(--text-color);
+  font-size: 2rem;
+  cursor: pointer;
+  z-index: 2;
+}
 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
 
 @media (max-width: 620px) {
   .header {
@@ -1132,4 +1138,156 @@ body {
   .contact-content {
     font-size: 16px;
   }
+}
+/* Стили для страницы записи */
+.booking-section {
+  padding: 80px 0;
+}
+
+.booking-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.booking-info {
+  background: rgba(92, 98, 236, 0.05);
+  padding: 30px;
+  border-radius: 16px;
+  align-self: start;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: var(--text-color);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(92, 98, 236, 0.3);
+  background-color: var(--project-card-bg);
+  color: var(--text-color);
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(92, 98, 236, 0.2);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.btn-booking {
+  margin-top: 20px;
+  background-color: var(--accent);
+  color: white;
+  padding: 15px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-booking:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(92, 98, 236, 0.4);
+}
+
+.availability-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.availability-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.availability-list .fa-check-circle {
+  color: #4caf50;
+}
+
+.availability-list .fa-times-circle {
+  color: #f44336;
+}
+
+/* Модальное окно подтверждения */
+.modal-body {
+  text-align: center;
+  padding: 40px;
+}
+
+.modal-icon {
+  font-size: 60px;
+  color: #4caf50;
+  margin-bottom: 20px;
+}
+
+.modal-title {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: var(--text-color);
+}
+
+.modal-text {
+  margin-bottom: 25px;
+  color: var(--text-color);
+  opacity: 0.8;
+}
+
+.modal-btn {
+  width: 100%;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .booking-container {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-info {
+    order: 2;
+  }
+}
+/* Стили для валидации формы */
+.error-message {
+  color: #f44336;
+  font-size: 14px;
+  margin-top: 5px;
+  display: none;
+}
+
+.invalid {
+  border-color: #f44336 !important;
+}
+
+.invalid:focus {
+  box-shadow: 0 0 0 2px rgba(244, 67, 54, 0.2) !important;
 }

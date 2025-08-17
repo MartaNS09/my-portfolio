@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marta - Записаться на консультацию</title>
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Подключаем flatpickr для календаря и выбора времени -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-row">
+                <a href="./index.html" class="logo" aria-label="Переход на главную страницу">
+                    <strong>Marta</strong> Frontend
+                </a>
+                <button class="dark-mode-btn">
+                    <img class="dark-mode-btn__icon" src="./img/icons/sun.svg" alt="Light mode">
+                    <img class="dark-mode-btn__icon" src="./img/icons/moon.svg" alt="Dark mode">
+                </button>
+                <ul class="nav-list">
+                    <li class="nav-list__item"><a class="nav-list__link" href="./index.html">Главная</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link" href="./projects.html">Проекты</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link" href="./skills.html">Навыки</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link" href="./contacts.html">Контакты</a></li>
+                    <li class="nav-list__item"><a class="nav-list__link nav-list__link--active"
+                            href="./booking.html">Записаться</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <main class="section booking-section">
+        <div class="container">
+            <h1 class="title-1">Старт нашего сотрудничества</h1>
+
+            <div class="booking-container">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="name">Ваше имя*</label>
+                        <input type="text" id="name" name="name" placeholder="Введите ваше имя" minlength="3"
+                            maxlength="20" required>
+                        <div class="error-message" id="nameError">Имя должно содержать от 3 до 20 букв</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Ваш номер телефона*</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+375 (__) ___-__-__" required>
+                        <div class="error-message" id="phoneError">Введите корректный номер телефона в формате +375 (XX)
+                            XXX-XX-XX</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Ваш email*</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                        <div class="error-message" id="emailError">Введите корректный email</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Дата консультации (необязательно)</label>
+                        <input type="text" id="date" name="date" placeholder="Выберите дату" class="datepicker">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Время консультации (необязательно)</label>
+                        <input type="text" id="time" name="time" placeholder="Выберите время" class="timepicker">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" placeholder="Опишите ваш проект или вопросы"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-booking">Записаться</button>
+                </form>
+
+
+                <div class="booking-info">
+                    <h2 class="title-2">Информация о записи</h2>
+                    <p>Заполните форму, чтобы записаться на консультацию по вашему проекту. Я свяжусь с вами в ближайшее
+                        время для уточнения деталей.</p>
+
+                    <h3 class="title-3">Доступное время:</h3>
+                    <ul class="availability-list">
+                        <li><i class="fas fa-check-circle"></i> Пн-Пт: 10:00 - 18:00</li>
+                        <li><i class="fas fa-check-circle"></i> Сб: 11:00 - 15:00</li>
+                        <li><i class="fas fa-times-circle"></i> Вс: выходной</li>
+                    </ul>
+
+                    <div class="about-note">
+                        <i class="fas fa-info-circle"></i> Поля, отмеченные *, обязательны для заполнения
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Модальное окно подтверждения -->
+    <div id="successModal" class="modal" style="display: none;">
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3 class="modal-title">Заявка отправлена!</h3>
+                <p class="modal-text">Я свяжусь с вами в ближайшее время для уточнения деталей.</p>
+                <button class="btn modal-btn" id="modalCloseBtn">Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <!-- Контакты в один блок -->
+                <div class="footer__contacts">
+                    <a href="mailto:martacrystal9@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i> martacrystal9@gmail.com
+                    </a>
+                    <a href="tel:+375297160566" class="contact-link">
+                        <i class="fas fa-phone-alt"></i> +375 (29) 716-05-66
+                    </a>
+                </div>
+
+                <!-- Соцсети -->
+                <div class="footer__social">
+                    <a href="https://github.com/ваш-ник" target="_blank" class="github-link" aria-label="GitHub">
+                        <img src="./img/icons/gitHub.svg" alt="GitHub" width="30" class="github-icon">
+                    </a>
+                </div>
+
+                <!-- Копирайт -->
+                <div class="copyright">
+                    <p>© 2025 Marta. Frontend Developer</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./js/main.js"></script>
+    <script src="./js/booking.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/inputmask@5.0.6/dist/inputmask.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/inputmask@5.0.6/dist/inputmask.date.extensions.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/inputmask@5.0.6/dist/inputmask.phone.extensions.min.js"></script>
+</body>
+
+</html>
